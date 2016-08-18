@@ -1,4 +1,9 @@
 Welcome to the ws-library wiki!
+
+*Index.php*
+
+__arquivo clinte do php responsavel por consumir as informações do web service__
+```
 <html>
 <?php  $ws = new SoapClient("http://batista:53180/Library/LibraryWs?wsdl"); ?>
     <head>
@@ -127,4 +132,5 @@ Welcome to the ws-library wiki!
         ?>
     </body>
 </html>
+```
 
